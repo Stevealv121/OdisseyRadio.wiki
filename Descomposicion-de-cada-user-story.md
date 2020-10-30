@@ -1,0 +1,1 @@
+Descomposicion de cada user story en tareas(issues)
