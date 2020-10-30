@@ -1,1 +1,0 @@
-Distribucion de historias de usuario por criticalidad
